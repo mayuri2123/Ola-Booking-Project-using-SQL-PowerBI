@@ -94,8 +94,8 @@ Key business insights derived from SQL include:
 ## 📊 Dashboard Preview  
 _Add screenshots of your Power BI dashboard here_ 👇  
 
-![Dashboard Screenshot 1](images/dashboard1.png)  
-![Dashboard Screenshot 2](images/dashboard2.png)  
+![Dashboard Screenshot 1](OVERALL.png)  
+![Dashboard Screenshot 2](Cancellation.png)  
 
 ---
 
