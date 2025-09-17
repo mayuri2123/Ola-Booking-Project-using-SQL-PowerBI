@@ -1,5 +1,5 @@
-# Ola-Booking-Project-using-SQL-PowerBI
-# 🚖   
+
+# 🚖 Ola-Booking-Project-using-SQL-PowerBI  
 
 A Power BI + SQL project designed to analyze Ola cab booking trends, cancellations, revenue, and customer/driver performance. This dashboard transforms raw ride data into actionable insights for operational efficiency and decision-making.  
 
